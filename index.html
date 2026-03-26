@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, Pejuang Keadilan!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <h1 class="title">Hello Pejuang Keadilan!</h1>
+      <p id="currentTime"></p>
+      <script src="script.js"></script>
+  </body>
+</html>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konsultasi Hukum Profesional</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/your-code.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo"><span></span></div>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#services">Layanan</a></li>
+                <li><a href="#about">Tentang Kami</a></li>
+                <li><a href="#contact" class="btn-nav">Konsultasi Sekarang</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <h1>Solusi Hukum Terpercaya & Transparan</h1>
+            <p>Kami membantu Anda menyelesaikan persoalan hukum dengan pendekatan yang edukatif dan profesional.</p>
+            <a href="#contact" class="btn-main">Mulai Konsultasi</a>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Layanan Unggulan</h2>
+            <div class="service-grid">
+                <div class="service-card">
+                    <h3>Pidana & Perdata</h3>
+                    <p>Pendampingan kasus sesuai regulasi KUHP terbaru dan Hukum Perdata Indonesia.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Hukum Digital (ITE)</h3>
+                    <p>Edukasi dan bantuan hukum terkait pencemaran nama baik dan transaksi elektronik.</p>
+                </div>
+                <div class="service-card">
+                    <h3>Hukum Korporat</h3>
+                    <p>Pengurusan legalitas usaha, kontrak kerja, dan kepatuhan operasional perusahaan.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Hubungi Kami</h2>
+            <form action="#">
+                <input type="text" placeholder="Nama Lengkap" required>
+                <input type="email" placeholder="Email Aktif" required>
+                <textarea placeholder="Ceritakan singkat permasalahan hukum Anda..." rows="5"></textarea>
+                <button type="submit" class="btn-submit">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 DEKA DONOVAN, S.H. & Partners - Solusi Hukum Digital</p>
+    </footer>
+</body>
+</html>
+  <section id="team" class="team">
+        <div class="container">
+            <h2>Advokat Kami</h2>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="profile-img"></div>
+                    <h3>Deka Donovan, S.H.</h3>
+                    <p>Spesialis Hukum Pidana, Perdata & ITE</p>
+                </div>
+                <div class="team-card">
+                    <div class="profile-img"></div>
+                    <h3>Indriani A., S.Ak.</h3>
+                    <p>Konsultan Audit & Hukum Korporat</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="appointment" class="appointment">
+        <div class="container">
+            <div class="appointment-box">
+                <h2>Jadwalkan Konsultasi</h2>
+                <p>Pilih waktu yang tersedia untuk diskusi mendalam via Zoom atau Tatap Muka.</p>
+                <form id="booking-form">
+                    <div class="form-group">
+                        <label>Pilih Layanan:</label>
+                        <select>
+                            <option>Konsultasi Pidana Umum</option>
+                            <option>Review Kontrak Bisnis</option>
+                            <option>Kasus Pencemaran Nama Baik (ITE)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Tanggal & Waktu:</label>
+                        <input type="datetime-local" required>
+                    </div>
+                    <button type="submit" class="btn-booking">Konfirmasi Jadwal</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <form id="whatsapp-form">
+    <div class="form-group">
+        <label>Nama Anda:</label>
+        <input type="text" id="client-name" placeholder="Nama Lengkap" required>
+    </div>
+    <div class="form-group">
+        <label>Pilih Layanan:</label>
+        <select id="service-type">
+            <option value="Konsultasi Pidana Umum">Konsultasi Pidana Umum</option>
+            <option value="Review Kontrak Bisnis">Review Kontrak Bisnis</option>
+            <option value="Kasus Pencemaran Nama Baik (ITE)">Kasus Pencemaran Nama Baik (ITE)</option>
+        </select>
+    </div>
+    <div class="form-group">
+        <label>Tanggal & Waktu:</label>
+        <input type="datetime-local" id="appointment-time" required>
+    </div>
+    <button type="submit" class="btn-booking">Konfirmasi via WhatsApp</button>
+</form>
+<section id="about" class="about">
+    <div class="container">
+        <div class="about-flex">
+            <div class="about-text">
+                <h2>Tentang Kami</h2>
+                <p>Kami hadir sebagai mitra hukum yang adaptif terhadap perubahan regulasi di Indonesia. Dengan fokus khusus pada <strong>Hukum Digital (ITE)</strong> serta <strong>Hukum Korporat</strong>, kami membantu Anda menavigasi kompleksitas hukum dengan cara yang edukatif dan transparan.</p>
+                <p>Di tengah dinamika KUHP terbaru, kami berkomitmen memberikan solusi yang taktis dan berintegritas, mulai dari penanganan kasus siber hingga pengurusan aspek legal operasional perusahaan.</p>
+            </div>
+            <div class="about-stats">
+                <div class="stat-item">
+                    <h3>99%</h3>
+                    <p>Kepuasan Klien</p>
+                </div>
+                <div class="stat-item">
+                    <h3>24/7</h3>
+                    <p>Konsultasi Cepat</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
